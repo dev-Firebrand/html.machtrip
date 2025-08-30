@@ -1,0 +1,46 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+    color: white;
+  }
+  
+  .navbar-brand span {
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+  
+  .hero {
+    background-color: #052D58;
+    color: white;
+    padding: 100px 0;
+  }
+  
+  .highlight {
+    color: orange;
+    font-weight: bold;
+  }
+  
+  .text-lemon {
+    color: orange;
+    /* background-color: #052D58; */
+  }
+  
+  .rating {
+    font-size: 1.5rem;
+    color: #114f23;
+  }
+  
+  .btn-outline-light:hover {
+    background-color: orange;
+    color: white;
+    font-weight: bold;
+  }
+  /* .container {
+    background-color: #052D58;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    font-weight: bold;
+  }
+   */
